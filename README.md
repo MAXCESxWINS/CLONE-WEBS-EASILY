@@ -1,6 +1,6 @@
 <div align="center">
 
-# AI Website Cloner Template
+# CLONE-WEBS-EASILY
 
 ### Clone any website with one command
 
@@ -8,23 +8,21 @@ Give your AI coding agent a URL and watch it recreate the website as a clean Nex
 
 **Best results with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) + Opus 5.5. Also supports Codex, Cursor, and OpenCode.**
 
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate) [![Discord](https://img.shields.io/badge/Join_the_community-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hrTSX5yTpB)
+[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/generate)
 
-[Quick Start](#quick-start) · [Watch Demo](#demo) · [Supported Platforms](#supported-platforms)
+[Quick Start](#quick-start) · [Preview](#preview) · [Supported Platforms](#supported-platforms)
 
-<a href="https://github.com/JCodesMore/ai-website-cloner-template/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a> <a href="https://github.com/JCodesMore/ai-website-cloner-template"><img src="https://img.shields.io/github/stars/JCodesMore/ai-website-cloner-template?style=flat" alt="Stars" /></a> <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/badges/token-badge.json" alt="tokens" />
+<a href="https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a> <a href="https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY"><img src="https://img.shields.io/github/stars/MAXCESxWINS/CLONE-WEBS-EASILY?style=flat" alt="Stars" /></a> <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/MAXCESxWINS/CLONE-WEBS-EASILY/badges/token-badge.json" alt="tokens" />
 
-  <a href="https://trendshift.io/repositories/24302?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-24302" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/24302" alt="JCodesMore%2Fai-website-cloner-template | Trendshift" width="250" height="55" /></a> <a href="https://www.star-history.com/jcodesmore/ai-website-cloner-template/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template&amp;theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" /><img alt="Star History Global Rank" src="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" width="216" height="55" /></picture></a>
+  <a href="https://www.star-history.com/maxcesxwins/clone-webs-easily/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=MAXCESxWINS/CLONE-WEBS-EASILY&amp;theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=MAXCESxWINS/CLONE-WEBS-EASILY" /><img alt="Star History Global Rank" src="https://api.star-history.com/badge?repo=MAXCESxWINS/CLONE-WEBS-EASILY" width="216" height="55" /></picture></a>
 
 </div>
 
 ---
 
-## Demo
+## Preview
 
-[![Watch the demo](docs/design-references/comparison.png)](https://youtu.be/O669pVZ_qr0)
-
-> Click the image above to watch the full demo on YouTube.
+![Clone comparison](docs/design-references/comparison.png)
 
 ## Quick Start
 
@@ -33,7 +31,7 @@ Give your AI coding agent a URL and watch it recreate the website as a clean Nex
 **Recommended: ask your agent.** Paste this into Codex, Claude Code, or your coding agent:
 
 ```text
-Set up https://github.com/JCodesMore/ai-website-cloner-template
+Set up https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY
 as a standalone project in a new folder on my computer.
 Ask me where to put it. Clone the repository, remove its origin remote,
 install dependencies, and run npm run check. Leave it ready for me
@@ -42,7 +40,7 @@ to clone a website.
 
 **Or create your own GitHub repository:**
 
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate)
+[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/generate)
 
 Give it a name and click **Create repository**. Then give your agent the new repository's link and ask it to clone it onto your computer, install dependencies, and run `npm run check`.
 
@@ -148,10 +146,10 @@ The project keeps one portable Agent Skill at `.agents/skills/clone-website/`. C
 ## Star History
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/charts/star-history-dark.svg" />
-  <img alt="Star History Chart" src="https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/charts/star-history.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MAXCESxWINS/CLONE-WEBS-EASILY/charts/star-history-dark.svg" />
+  <img alt="Star History Chart" src="https://raw.githubusercontent.com/MAXCESxWINS/CLONE-WEBS-EASILY/charts/star-history.svg" />
 </picture>
 
 ## License
 
-MIT
+MIT — Maintained by [maxces](https://github.com/MAXCESxWINS)

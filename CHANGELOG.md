@@ -41,7 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Removed a redundant note about editing the canonical skill from the README
 
 ### Security
-- Update Next.js and eslint-config-next to 16.3.5 with exact version pins, and refresh vulnerable transitive dependencies. Thanks to @atahan150 for the report in [#117](https://github.com/JCodesMore/ai-website-cloner-template/issues/117) and proposed fix in [#118](https://github.com/JCodesMore/ai-website-cloner-template/pull/118).
+- Update Next.js and eslint-config-next to 16.3.5 with exact version pins, and refresh vulnerable transitive dependencies.
 
 ## [0.5.0] - 2026-09-17
 
@@ -140,7 +140,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Package.json metadata (description, repository, homepage, keywords, engines)
 
 ### Fixed
-- LICENSE copyright holder now attributed to JCodesMore
+- LICENSE copyright holder now attributed to maxces
 
 ## [0.1.0] - 2026-03-28
 
@@ -155,15 +155,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - MIT license
 - README with badges, demo section, quick start, and star history
 
-[Unreleased]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.6.2...HEAD
-[0.6.2]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.6.1...v0.6.2
-[0.6.1]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.6.0...v0.6.1
-[0.6.0]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.5.1...v0.6.0
-[0.5.1]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.5.0...v0.5.1
-[0.5.0]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.4.0...v0.5.0
-[0.4.0]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.3.1...v0.4.0
-[0.3.1]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.3.0...v0.3.1
-[0.3.0]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.1.1...v0.2.0
-[0.1.1]: https://github.com/JCodesMore/ai-website-cloner-template/compare/v0.1.0...v0.1.1
-[0.1.0]: https://github.com/JCodesMore/ai-website-cloner-template/releases/tag/v0.1.0
+[Unreleased]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.6.2...HEAD
+[0.6.2]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.6.1...v0.6.2
+[0.6.1]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.6.0...v0.6.1
+[0.6.0]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.5.1...v0.6.0
+[0.5.1]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.5.0...v0.5.1
+[0.5.0]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.3.1...v0.4.0
+[0.3.1]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.3.0...v0.3.1
+[0.3.0]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.1.1...v0.2.0
+[0.1.1]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/releases/tag/v0.1.0

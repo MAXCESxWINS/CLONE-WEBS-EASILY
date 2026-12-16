@@ -3,15 +3,15 @@
   "version": "0.6.2",
   "private": true,
   "description": "Clone any website into a clean, modern Next.js codebase using AI coding agents",
-  "author": "JCodesMore",
+  "author": "maxces",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template.git"
+    "url": "https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY.git"
   },
-  "homepage": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "homepage": "https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY",
   "bugs": {
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template/issues"
+    "url": "https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/issues"
   },
   "keywords": [
     "claude-code",

@@ -11,15 +11,15 @@ Thanks for your interest in improving the **AI Website Cloner Template**! This g
 - **Fix bugs** in the Next.js scaffold
 - **Improve documentation** — the README, `AGENTS.md`, or the skill references
 
-Browse the [open issues](https://github.com/JCodesMore/ai-website-cloner-template/issues) for something to pick up. For substantial or potentially breaking changes, consider opening an issue first so we can align on the approach before significant work begins.
+Browse the [open issues](https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/issues) for something to pick up. For substantial or potentially breaking changes, consider opening an issue first so we can align on the approach before significant work begins.
 
 ## Development setup
 
 **Prerequisites:** [Node.js](https://nodejs.org/) 24+.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-website-cloner-template.git
-cd ai-website-cloner-template
+git clone https://github.com/YOUR-USERNAME/CLONE-WEBS-EASILY.git
+cd CLONE-WEBS-EASILY
 npm ci
 ```
 
@@ -46,4 +46,4 @@ Edit the canonical skill and its references directly. There is no generation or 
 
 ## Questions
 
-Ask in the [Discord community](https://discord.gg/hrTSX5yTpB) — happy to help you get started.
+Open an [issue](https://github.com/MAXCESxWINS/CLONE-WEBS-EASILY/issues) on GitHub — happy to help you get started.
